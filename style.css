@@ -1,0 +1,158 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0 30px;
+    border-bottom: 1px solid #ddd;
+    ;
+}
+header ul {
+    flex-direction: row;
+    display: flex;
+    gap: 50px;
+    text-decoration: none;
+    list-style: none;
+}
+
+.top-right {
+    font-size: 0.9rem;
+    color: #555;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 60px;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 500px;
+    gap: 0;
+}
+
+
+.hero-section {
+    display: flex;
+    position: relative;
+    width: 100%;
+}
+
+.section-content {
+    width: fit-content;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding: 0;
+    background-color: orange;
+}
+
+.top-section {
+    border-radius: 20px 0px 0px 0px;
+    display: flex;
+    height: fit-content;
+}
+
+.top-section .section-content {
+    align-items: flex-start;
+}
+.top-top{
+    border-radius: 20px 20px 0 0;
+    width: 100%;
+    background-color: orange;
+}
+.middle-section {
+    height: 200px;
+    border-radius: 0px 20px 0 20px;
+    background-color: orange;
+}
+
+.bottom-section {
+    border-radius: 0px 0px 20px 30px;
+    height: fit-content;
+
+}
+.down-under {
+    border-radius: 0px 0px 20px 20px;
+    width: 100%;
+    background-color: orange;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 30px;
+    object-fit: none;
+
+}
+.small-images {
+    display: flex;
+    border: 1px black;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 0px 10px 0px 0px;
+    margin-right: auto; /* push to the left side */
+}
+
+.upper-small-img{
+    display: flex;
+    border: 5px black;
+    flex-direction: column;
+    margin-left: auto;
+    background-color: white;
+    border-radius: 0px 0px 0px 10px;
+}
+
+h1 {
+    font-size: 6rem;
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 30px;
+}
+
+.hero-text p {
+    max-width: 400px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+
+.socials {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.socials a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    border: 1px solid #000;
+    border-radius: 50%;
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+}
+.stats {
+    display: flex;
+    gap: 60px;
+}
+
+.stats h2 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.stats p {
+    font-size: 0.9rem;
+    color: #555;
+    max-width: 180px;
+}
